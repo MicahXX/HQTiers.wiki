@@ -1,5 +1,3 @@
-# Changelogs
-
 ## [2.6] — August 11, 2026
 
 ### Added
