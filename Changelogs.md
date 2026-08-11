@@ -1,3 +1,11 @@
+## [2.7] — August 11, 2026
+
+### Changed
+
+* tablist off by default
+
+---
+
 ## [2.6] — August 11, 2026
 
 ### Added
