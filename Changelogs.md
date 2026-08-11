@@ -5,10 +5,6 @@
 * Added support for displaying the **selected ladder** when no player stats are available.
 * Falls back to the **highest ladder** when no ladder is explicitly selected.
 
-### Changed
-
-* Updated version to **2.6**.
-
 ---
 
 ## [2.5] — August 10, 2026
@@ -22,10 +18,6 @@
 
 * Fixed **Lunar nametag** rendering.
 
-### Changed
-
-* Updated version to **2.5**.
-
 ---
 
 ## [2.4] — August 9, 2026
@@ -37,7 +29,6 @@
 ### Changed
 
 * Cleaned up and refactored the codebase.
-* Updated version to **2.4**.
 
 ---
 
@@ -53,7 +44,6 @@
 ### Changed
 
 * Updated the rank/stat system to work with the new API.
-* Updated version from **2.2 → 2.3**.
 
 ---
 
@@ -73,10 +63,6 @@
 ### Fixed
 
 * Various fixes and improvements to the stats and leaderboard systems.
-
-### Changed
-
-* Updated version to **2.1**.
 
 ---
 
