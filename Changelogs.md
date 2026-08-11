@@ -145,13 +145,3 @@
 * Fixed multiple issues affecting the mod.
 * Made several additional fixes and adjustments.
 
-### Documentation
-
-* Updated the README.
-
----
-
-## Development History
-
-This release cycle includes a major overhaul of the mod's API integration, rendering, rank/stat systems, and UI. It also introduces improved client compatibility, new keybinds, better leaderboard and player-stat displays, and preparation for additional ranked gamemodes.
-
