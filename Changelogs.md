@@ -1,3 +1,13 @@
+## [3.0] — August 17, 2026
+
+### Changed
+
+* Changed nethop into nethpot.
+* Changed a few parts of the code.
+
+
+---
+
 ## [2.9] — August 16, 2026
 
 ### Changed
