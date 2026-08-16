@@ -1,10 +1,20 @@
+## [3.1] — August 17, 2026
+
+### Changed
+
+* Changed how we got the data from the api so we get the tier and elo from one place (/leaderboard/{ladder})
+
+### Fixed
+* Fixed issues cuz of the new api changes.
+
+---
+
 ## [3.0] — August 17, 2026
 
 ### Changed
 
 * Changed nethop into nethpot.
 * Changed a few parts of the code.
-
 
 ---
 
