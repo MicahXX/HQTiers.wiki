@@ -1,3 +1,37 @@
+## HQTiers 2.9-1.21.11
+**August 16, 2026** — by micahcode
+
+### Changed
+
+* Updated rendering.
+
+### Improved
+
+* Improved general performance.
+
+### Fixed
+
+* Fixed performance with Lunar.
+
+---
+
+## HQTiers 2.8-1.21.11
+**August 14, 2026** — by micahcode
+
+### Changed
+
+* Refactored the entire codebase.
+
+### Improved
+
+* Improved performance.
+
+### Fixed
+
+* Fixed some stuff with the LB and PlayerStatsScreen.
+
+---
+
 ## [2.7] — August 11, 2026
 
 ### Changed
