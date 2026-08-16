@@ -1,5 +1,4 @@
-## HQTiers 2.9-1.21.11
-**August 16, 2026** — by micahcode
+## [2.9] — August 16, 2026
 
 ### Changed
 
@@ -15,8 +14,7 @@
 
 ---
 
-## HQTiers 2.8-1.21.11
-**August 14, 2026** — by micahcode
+## [2.8] — August 14, 2026
 
 ### Changed
 
