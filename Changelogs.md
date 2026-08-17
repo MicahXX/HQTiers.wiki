@@ -1,5 +1,15 @@
 ## [3.1] — August 17, 2026
 
+### Added
+
+* 2 new keybinds
+* nametag off/on default:on
+* tab list off/on default:off
+
+---
+
+## [3.1] — August 17, 2026
+
 ### Changed
 
 * Changed how we got the data from the api so we get the tier and elo from one place (/leaderboard/{ladder})
