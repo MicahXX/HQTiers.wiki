@@ -4,7 +4,7 @@
 
 * Ability to see actual TR in nametag (default: off)
 
-## Fixed
+### Fixed
 * Wording issues
 * some other small bugs
 
