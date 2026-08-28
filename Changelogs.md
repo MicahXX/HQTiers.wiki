@@ -1,3 +1,15 @@
+## [3.3] — August 29, 2026
+
+### Added
+
+* Ability to see actual TR in nametag (default: off)
+
+## Fixed
+* Wording issues
+* some other small bugs
+
+---
+
 ## [3.2] — August 17, 2026
 
 ### Added
