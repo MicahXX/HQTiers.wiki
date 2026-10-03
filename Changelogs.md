@@ -1,3 +1,34 @@
+## [4.0] — October 3, 2026
+
+### Added
+
+* Individual **Left/Right positioning** for each nametag element (default: left).
+* Settings to remove **icon spacing** and the **separator beside the player name**.
+* Fully working **global leaderboard** with placements, points, pagination, search, and refresh.
+* Live nametag preview displaying **your Minecraft username**.
+
+### Improved
+
+* Redesigned the nametag settings screen with clearer controls and support for smaller GUI sizes.
+* Updated dependencies for each supported Minecraft version.
+
+### Changed
+
+* Global nametags now show your **global placement**.
+* Players who haven't played ranked no longer display a global nametag.
+* Replaced the nonfunctional streak column with **win rate**.
+* Global leaderboard profiles now open the player overview.
+
+### Fixed
+
+* Incorrect TR values and rating-history labels.
+* Highest-tier selection.
+* Dangling separators, doubled spaces, and duplicate nametag decorations.
+* Duplicate history requests and outdated search/history results appearing after switching selections.
+* Minecraft version compatibility requirements.
+
+---
+
 ## [3.3] — August 29, 2026
 
 ### Added
